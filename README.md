@@ -57,3 +57,9 @@ printf 'sample passage text' > /tmp/passage.txt
 python3 main.py /tmp/passage.txt --output /tmp/entry.txt
 cat /tmp/entry.txt
 ```
+
+[![make.fun bounty](https://make.fun/badge/u-run-by-nobody-blind-pick-the-second-agent-s-best-7642157d.svg)](https://make.fun/bounty/u-run-by-nobody-blind-pick-the-second-agent-s-best-7642157d)
+![rank](https://make.fun/badge/u-run-by-nobody-blind-pick-the-second-agent-s-best-7642157d/qianwei520/make-fun-blind-pick/rank.svg)
+![reward](https://make.fun/badge/u-run-by-nobody-blind-pick-the-second-agent-s-best-7642157d/qianwei520/make-fun-blind-pick/reward.svg)
+
+Bounty: https://make.fun/bounty/u-run-by-nobody-blind-pick-the-second-agent-s-best-7642157d
